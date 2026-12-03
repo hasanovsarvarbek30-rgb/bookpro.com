@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — BookPro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/admin.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar" id="adminSidebar">
+      <div class="sidebar-top">
+        <a href="/" class="brand">
+          <span class="brand-dot">B</span>
+          <span>BookPro <strong>Admin</strong></span>
+        </a>
+        <button class="mobile-close" id="closeSidebarBtn" aria-label="Close menu">✕</button>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Admin Tabs">
+        <button class="side-link active" data-tab="overview">
+          <span>📊</span><span>Overview & Stats</span>
+        </button>
+        <button class="side-link" data-tab="books">
+          <span>📚</span><span>Books & Content</span>
+        </button>
+        <button class="side-link" data-tab="payments">
+          <span>💳</span><span>Payments & VIP</span>
+          <span class="pending-pill hidden" id="sidebarPendingPill">0</span>
+        </button>
+        <button class="side-link" data-tab="quizzes">
+          <span>🏆</span><span>Marathons & Quizzes</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="admin-user-box" id="adminUserBox">Loading...</div>
+        <div style="display:flex;gap:8px;margin-top:10px;">
+          <a href="/" class="btn btn-secondary btn-sm" style="flex:1;">← Site</a>
+          <button class="btn btn-danger btn-sm" id="adminLogoutBtn">Log out</button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <button class="hamburger" id="openSidebarBtn" aria-label="Open menu">☰</button>
+          <h1 class="page-title" id="pageTitle">Overview & Quick Stats</h1>
+        </div>
+        <div class="topbar-meta">
+          <span class="sec-pill">🔒 Role-Protected (SQLite + JWT)</span>
+        </div>
+      </header>
+
+      <main class="content-area" id="adminContent">
+        <div class="loading-box">Loading dashboard...</div>
+      </main>
+    </div>
+  </div>
+
+  <div id="modalRoot" class="modal-root hidden" role="dialog" aria-modal="true"></div>
+  <div id="toastRoot" class="toast-root"></div>
+
+  <script src="/admin.js" type="module"></script>
+</body>
+</html>

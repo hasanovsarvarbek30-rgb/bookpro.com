@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookPro — Audio va elektron kitoblar kutubxonasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-nav="home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="#FF6B00" />
+            <path d="M7.5 9.5C7.5 8.67 8.17 8 9 8H13.5V20H9C8.17 20 7.5 19.33 7.5 18.5V9.5Z" fill="#fff" fill-opacity="0.95"/>
+            <path d="M14.5 8H19C19.83 8 20.5 8.67 20.5 9.5V18.5C20.5 19.33 19.83 20 19 20H14.5V8Z" fill="#fff" fill-opacity="0.78"/>
+          </svg>
+        </span>
+        <span class="brand-text">bookpro</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <button class="nav-link active" data-nav="home" data-i18n="nav_home">Asosiy</button>
+        <button class="nav-link" data-nav="library" data-i18n="nav_library">Kutubxona</button>
+        <button class="nav-link" data-nav="shelf" data-i18n="nav_shelf">Mutolaaxona</button>
+        <button class="nav-link" data-nav="orom" data-i18n="nav_orom">Orom</button>
+        <button class="nav-link" data-nav="marra" data-i18n="nav_marra">Marra</button>
+        <button class="nav-link" data-nav="davra" data-i18n="nav_davra">Davra</button>
+        <button class="nav-link" data-nav="authors" data-i18n="nav_authors">Mualliflar</button>
+        <button class="nav-link nav-admin hidden" id="navAdminBtn" data-nav="admin">Admin</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="openSearchBtn" title="Search (⌘K)" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/>
+          </svg>
+        </button>
+
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn active" data-lang="uz">O'Z</button>
+          <button class="lang-btn" data-lang="uz-cyrl">ЎЗ</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <button class="icon-btn" id="themeToggleBtn" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">☾</button>
+
+        <div id="authHeaderSlot" style="display:flex;align-items:center;gap:6px;">
+          <button class="btn btn-secondary btn-sm" id="openAuthBtn" data-i18n="login_btn">Kirish</button>
+          <button class="btn btn-primary btn-sm" id="openRegBtn" data-i18n="register_btn">Ro‘yxatdan o‘tish</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="appMain" class="app-main"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-icon">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+              <rect width="28" height="28" rx="8" fill="#FF6B00" />
+              <path d="M7.5 9.5C7.5 8.67 8.17 8 9 8H13.5V20H9C8.17 20 7.5 19.33 7.5 18.5V9.5Z" fill="#fff"/>
+              <path d="M14.5 8H19C19.83 8 20.5 8.67 20.5 9.5V18.5C20.5 19.33 19.83 20 19 20H14.5V8Z" fill="#fff" fill-opacity="0.78"/>
+            </svg>
+          </span>
+          <span class="brand-text">bookpro</span>
+        </div>
+        <p class="footer-desc" data-i18n="footer_desc">O‘qing. Tinglang. Fikrlang. SQL bazasi va Anti-Cheat Arena bilan himoyalangan zamonaviy kutubxona.</p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4 data-i18n="footer_platform">Platforma</h4>
+          <a href="#library" data-nav="library" data-i18n="nav_library">Kutubxona</a>
+          <a href="#shelf" data-nav="shelf" data-i18n="nav_shelf">Mutolaaxona</a>
+          <a href="#orom" data-nav="orom" data-i18n="nav_orom">Orom</a>
+          <a href="#marra" data-nav="marra" data-i18n="nav_marra">Marra</a>
+        </div>
+        <div>
+          <h4 data-i18n="footer_community">Hamjamiyat</h4>
+          <a href="#davra" data-nav="davra" data-i18n="nav_davra">Davra</a>
+          <a href="#authors" data-nav="authors" data-i18n="nav_authors">Mualliflar</a>
+          <button class="link-btn" id="openSupportBtn" data-i18n="support_btn">Yordam markazi</button>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 BookPro. SQLite + HttpOnly JWT Secured.</span>
+      <span class="security-badge">PBKDF2/Scrypt • HMAC-SHA256 • Anti-Cheat Verified</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Nav (Mutolaa style) -->
+  <nav class="bottom-nav" aria-label="Mobile Navigation">
+    <button class="bottom-nav-item active" data-nav="home">
+      <span>🏠</span><small data-i18n="nav_home">Asosiy</small>
+    </button>
+    <button class="bottom-nav-item" data-nav="shelf">
+      <span>📚</span><small data-i18n="nav_shelf">Mutolaaxona</small>
+    </button>
+    <button class="bottom-nav-item" data-nav="orom">
+      <span>🎧</span><small data-i18n="nav_orom">Orom</small>
+    </button>
+    <button class="bottom-nav-item" data-nav="davra">
+      <span>💬</span><small data-i18n="nav_davra">Davra</small>
+    </button>
+    <button class="bottom-nav-item" id="mobileAccountBtn">
+      <span>👤</span><small data-i18n="account_btn">Akkaunt</small>
+    </button>
+  </nav>
+
+  <!-- Modal Root -->
+  <div id="modalRoot" class="modal-root hidden" role="dialog" aria-modal="true"></div>
+  <!-- Toast Root -->
+  <div id="toastRoot" class="toast-root"></div>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

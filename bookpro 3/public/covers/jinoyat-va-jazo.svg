@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="420" viewBox="0 0 300 420">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="420" rx="16" fill="url(#g)"/>
+  <rect x="14" y="14" width="272" height="392" rx="12" fill="none" stroke="#FCA5A5" stroke-opacity="0.28" stroke-width="1.5"/>
+  <polygon points="150,72 190,185 110,185" fill="#DC2626" opacity="0.28"/><line x1="150" y1="72" x2="150" y2="195" stroke="#FCA5A5" stroke-width="2" opacity="0.6"/><circle cx="150" cy="125" r="26" fill="none" stroke="#FCA5A5" stroke-width="2.5"/>
+  <text x="28" y="275" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#FCA5A5" letter-spacing="1">ФЁДОР ДОСТОЕВСКИЙ</text>
+  <text x="28" y="315" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">Жиноят ва жазо</text>
+  <rect x="28" y="356" width="84" height="24" rx="12" fill="rgba(255,255,255,0.16)"/>
+  <text x="70" y="372" text-anchor="middle" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">BOOKPRO</text>
+</svg>
